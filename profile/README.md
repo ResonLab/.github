@@ -19,9 +19,9 @@ premières quand plusieurs personnes travaillent sur les mêmes données.
 | | | |
 |---|---|---|
 | <img src="https://resonlab.github.io/logos/ohmnia.svg" width="40"> | **[Ohmnia](https://github.com/ResonLab/ohmnia)** | Gestion pour indépendant : facturation, devis, suivi du temps, inventaire, comptabilité simplifiée. **[Site](https://resonlab.github.io/ohmnia/)** |
-| <img src="https://resonlab.github.io/logos/scenika.svg" width="40"> | **[Scenika](https://github.com/ResonLab/scenika)** | Événementiel : parc matériel son et lumière, location, calcul de puissance, adressage DMX. |
-| <img src="https://resonlab.github.io/logos/acustika.svg" width="40"> | **[Acustika](https://github.com/ResonLab/acustika)** | Simulation acoustique : couverture d'enceintes dans une salle, et conseil de placement. |
-| <img src="https://resonlab.github.io/logos/nexika.svg" width="40"> | **[Nexika](https://github.com/ResonLab/nexika)** | Le serveur multi-postes, partagé par Ohmnia et Scenika. |
+| <img src="https://resonlab.github.io/logos/scenika.svg" width="40"> | **[Scenika](https://github.com/ResonLab/scenika)** | Événementiel : parc matériel son et lumière, location, calcul de puissance, adressage DMX. **[Site](https://resonlab.github.io/scenika/)** |
+| <img src="https://resonlab.github.io/logos/acustika.svg" width="40"> | **[Acustika](https://github.com/ResonLab/acustika)** | Simulation acoustique : couverture d'enceintes dans une salle, et conseil de placement. **[Site](https://resonlab.github.io/acustika/)** |
+| <img src="https://resonlab.github.io/logos/nexika.svg" width="40"> | **[Nexika](https://github.com/ResonLab/nexika)** | Le serveur multi-postes, partagé par Ohmnia et Scenika. **[Site](https://resonlab.github.io/nexika/)** |
 
 ## Ce en quoi nous croyons
 
@@ -54,9 +54,9 @@ first two when several people work on the same data.
 | | | |
 |---|---|---|
 | <img src="https://resonlab.github.io/logos/ohmnia.svg" width="40"> | **[Ohmnia](https://github.com/ResonLab/ohmnia)** | Freelance business management: invoicing, quotes, time tracking, inventory, simplified accounting. **[Website](https://resonlab.github.io/ohmnia/en/)** |
-| <img src="https://resonlab.github.io/logos/scenika.svg" width="40"> | **[Scenika](https://github.com/ResonLab/scenika)** | Live events: audio and lighting inventory, rentals, power calculation, DMX addressing. |
-| <img src="https://resonlab.github.io/logos/acustika.svg" width="40"> | **[Acustika](https://github.com/ResonLab/acustika)** | Acoustic simulation: loudspeaker coverage in a room, and placement advice. |
-| <img src="https://resonlab.github.io/logos/nexika.svg" width="40"> | **[Nexika](https://github.com/ResonLab/nexika)** | The multi-workstation server, shared by Ohmnia and Scenika. |
+| <img src="https://resonlab.github.io/logos/scenika.svg" width="40"> | **[Scenika](https://github.com/ResonLab/scenika)** | Live events: audio and lighting inventory, rentals, power calculation, DMX addressing. **[Website](https://resonlab.github.io/scenika/en/)** |
+| <img src="https://resonlab.github.io/logos/acustika.svg" width="40"> | **[Acustika](https://github.com/ResonLab/acustika)** | Acoustic simulation: loudspeaker coverage in a room, and placement advice. **[Website](https://resonlab.github.io/acustika/en/)** |
+| <img src="https://resonlab.github.io/logos/nexika.svg" width="40"> | **[Nexika](https://github.com/ResonLab/nexika)** | The multi-workstation server, shared by Ohmnia and Scenika. **[Website](https://resonlab.github.io/nexika/en/)** |
 
 ## What we stand for
 
@@ -81,7 +81,7 @@ applications, not just in the terms.
 ---
 
 <p align="center">
-  <a href="https://resonlab.github.io">resonlab.github.io</a>
+  <a href="https://resonlab.github.io">resonlab.github.io</a> &nbsp;·&nbsp; <a href="https://resonlab.github.io/en/">English</a>
   &nbsp;·&nbsp;
   Tout est publié sous licence MIT — <em>Everything is MIT licensed</em>
 </p>
